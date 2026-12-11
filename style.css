@@ -1,4 +1,25 @@
-body{background-color: black
-    ;}
+body{background-color: hwb(332 31% 21%);
+}
+
 .grade{margin: auto;
-padding: auto ;}
+    padding: auto;
+    background-color: rgb(183, 25, 149);
+}
+
+header {
+    background-color: aliceblue;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: rgb(218, 188, 240);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+input {
+    padding: 12px;
+}
