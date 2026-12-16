@@ -1,66 +1,12 @@
-
 body {
-    background-color: #ffe4ef;
+    background-color: pink;
+    color: #c2185b;
 }
 
-.grade {
-    margin: auto;
-    padding: auto;
-    background-color: #fff0f6;
-}
-
-/* CABEÇALHO */
 header {
-    background-color: #ffb6d5;
-    padding: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    background-color: #ffb6d9;
 }
 
-/* LOGO */
-.logo {
-    color: #d63384;
-    font-size: 28px;
-    font-weight: bold;
-}
-
-/* PESQUISA */
-input {
-    padding: 12px;
-    border-radius: 20px;
-    border: 2px solid #e88bb5;
-    background-color: white;
-}
-
-/* MENU */
 aside {
-    background-color: #ffd1e4;
-    padding: 20px;
-}
-
-/* VÍDEOS */
-.videos {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    padding: 20px;
-}
-
-/* QUADROS DOS VÍDEOS */
-.video iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border-radius: 12px;
-    border: 2px solid #f08bb8;
-}
-
-/* TÍTULOS */
-.video h3 {
-    color: #a62964;
-    margin-top: 10px;
-}
-
-.video p {
-    color: #bd6891;
+    background-color: #ffcce3;
 }
