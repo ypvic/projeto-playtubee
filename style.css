@@ -139,3 +139,47 @@ main h2 {
         width: 100%;
     }
 }
+
+header {
+    height: 75px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #c2185b;
+    font-size: 30px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.videos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.video {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #e9a6c4;
+}
+
+.video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 3px solid #ffb6d9;
+    border-radius: 12px;
+    display: block;
+}
+
+.video h3 {
+    margin-top: 12px;
+    color: #a51d60;
+}
+
+.video p {
+    color: #bd6891;
+}
