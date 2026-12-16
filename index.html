@@ -1,62 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vocetube</title>
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoceTube</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <header>
-        <h1 class="logo">VoceTube</h1>
+  <div class="pagina">
 
-        <input type="text" placeholder="Pesquisar">
-
-        <button>🔍</button>
+    <header class="header">
+      <h1 class="logo">♥ VoceTube</h1>
+      <div class="busca">
+        <input type="text" placeholder="Pesquisar vídeos">
+        <button>Buscar</button>
+      </div>
     </header>
 
-    <aside>
-        <p>Inicio</p>
-        <p>Incrições</p>
-        <hr>
-        <p>Biblioteca</p>
-        <p>Historico</p>
-        <p>Videos curtos</p>
-    </aside>
-    
-    <main>
-        <h2>Recomendados</h2>
-        <section class="Videos">
+    <nav class="sidebar">
+      <a href="#">🏠 Início</a>
+      <a href="#">🎮 Games</a>
+      <a href="#">⚽ Futebol</a>
+      <a href="#">🎵 Música</a>
+      <a href="#">🍰 Culinária</a>
+      <a href="#">💄 Beleza</a>
+      <a href="#">📚 Estudos</a>
+    </nav>
 
-            <div class="Videos">
+    <main class="main">
+      <article class="card">
+        <div class="Videos">
                 <iframe src="https://www.youtube.com/embed/5YluC__EZcw"
                  allowfullscreen></iframe>
                  <h3>Não botei meu bebê na catequese e ele ficou assim</h3>
                  <p>T3ddy Games</p>
             </div>
 
-            <div class="Videos">
+      </article>
+
+      <article class="card">
+                    <div class="Videos">
                 <iframe src="https://www.youtube.com/embed/eovx9QyNkR0"
                  allowfullscreen></iframe>
                  <h3>Briga Briga</h3>
                  <p>Ismeiow</p>
             </div>   
-            
-            <div class="Videos">
+
+      </article>
+
+      <article class="card">
+      <div class="Videos">
                 <iframe src="https://www.youtube.com/embed/wXjX6QHpwww"
                  allowfullscreen></iframe>
                  <h3>O desespero dos influenciadores SEM AS BETS</h3>
                  <p>Matando mateus a grito</p>
             </div>
-            
-             <div class="Videos">
+      </article>
+
+      <article class="card">
+                    <div class="Videos">
                 <iframe src="https://www.youtube.com/embed/UrtenQ77lUA"
                  allowfullscreen></iframe>
                  <h3>Cesio-137</h3>
                  <p>Canal nostalgia</p>
             </div>
-        </section>
-    </main>
+      </article>
+
 </body>
+</html>
