@@ -1,12 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
 body {
-    background-color: pink;
-    color: #c2185b;
+    background-color: #fff0f6;
+    color: #8f2856;
 }
 
 header {
     background-color: #ffb6d9;
+    width: 100%;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 8px #e7a1bf;
+}
+
+.logo {
+    color: #c2185b;
+    font-size: 27px;
+    white-space: nowrap;
+}
+
+header input {
+    width: 400px;
+    padding: 12px 18px;
+    border: 2px solid #e88bb5;
+    border-radius: 25px;
+    background-color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+header input:focus {
+    border-color: #d63384;
+}
+
+header button {
+    background-color: #e75491;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 20px;
+    cursor: pointer;
 }
 
 aside {
-    background-color: #ffcce3;
+    width: 200px;
+    min-height: 100vh;
+    background-color: #ffd6e8;
+    padding: 20px;
+    position: absolute;
+    left: 0;
+    top: 65px;
+}
+
+aside p {
+    padding: 15px 10px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+aside p:hover {
+    background-color: #ffb6d9;
+    color: #a51d60;
+}
+
+main {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+main h2 {
+    color: #c2185b;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.videos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 3px solid #ffb6d9;
+    border-radius: 15px;
+}
+
+.video h3 {
+    color: #a51d60;
+    font-size: 17px;
+    margin-top: 12px;
+    margin-bottom: 6px;
+}
+
+.video p {
+    color: #bd6891;
+    font-size: 14px;
+}
+
+.video {
+    transition: 0.3s;
+}
+
+.video:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 900px) {
+    .videos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    aside {
+        display: none;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .videos {
+        grid-template-columns: 1fr;
+    }
+
+    header input {
+        width: 100%;
+    }
 }
