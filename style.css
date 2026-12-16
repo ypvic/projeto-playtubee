@@ -1,9 +1,10 @@
 
 body {
-    background-color: #ffe4ef
-    ;}
+    background-color: #ffe4ef;
+}
 
-.grade {margin: auto;
+.grade {
+    margin: auto;
     padding: auto;
     background-color: #fff0f6;
 }
